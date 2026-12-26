@@ -28,6 +28,7 @@ FrameShift is local-only: it holds no `INTERNET` permission, makes no network
 requests, and contains no ads, analytics, or trackers. All processing happens
 on-device.
 
-Privacy Policy page: https://priyanshu00007.github.io/Frameshift/privacy-policy.html
-(source: [`docs/privacy-policy.html`](docs/privacy-policy.html), published via
+Privacy Policy: [`PRIVACY_POLICY.md`](PRIVACY_POLICY.md) ·
+https://priyanshu00007.github.io/Frameshift/privacy-policy.html
+(HTML version in [`docs/privacy-policy.html`](docs/privacy-policy.html), published via
 GitHub Pages from the `/docs` folder on the `main` branch).
