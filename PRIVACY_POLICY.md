@@ -9,7 +9,7 @@
 
 FrameShift is an Android app for viewing and converting videos and images (e.g. MOV, HEIC/HEIF and MP4 to MP4, and HEIC/HEIF to JPEG, PNG, or WebP) directly on your device, with hardware-accelerated transcoding and custom export presets.
 
-Questions about this policy can be sent to [priyanshurathod.22.cse@iite.indusuni.ac.in](mailto:priyanshurathod.22.cse@iite.indusuni.ac.in).
+Questions about this policy can be sent to [priyanshurathod518@gmail.com](mailto:priyanshurathod518@gmail.com).
 
 ## 2. Information the app processes on your device
 
@@ -60,7 +60,7 @@ FrameShift is a general-purpose media tool and is not directed at children. Beca
 
 ## 10. Your rights
 
-Because FrameShift collects no data off your device and operates no servers, there is no copy of your information held by us to access, export, correct, or delete on request. Everything the app stores is on your device and under your control using the deletion options described in Section 7. If you have any question about this policy, contact us at [priyanshurathod.22.cse@iite.indusuni.ac.in](mailto:priyanshurathod.22.cse@iite.indusuni.ac.in).
+Because FrameShift collects no data off your device and operates no servers, there is no copy of your information held by us to access, export, correct, or delete on request. Everything the app stores is on your device and under your control using the deletion options described in Section 7. If you have any question about this policy, contact us at [priyanshurathod518@gmail.com](mailto:priyanshurathod518@gmail.com).
 
 ## 11. Changes to this policy
 
@@ -69,5 +69,5 @@ If this policy changes, the updated version will be posted on this page with a n
 ## 12. Contact
 
 FrameShift developer
-Email: [priyanshurathod.22.cse@iite.indusuni.ac.in](mailto:priyanshurathod.22.cse@iite.indusuni.ac.in)
+Email: [priyanshurathod518@gmail.com](mailto:priyanshurathod518@gmail.com)
 Project: [github.com/priyanshu00007/Frameshift](https://github.com/priyanshu00007/Frameshift)
