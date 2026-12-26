@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">FrameShift</string>
+    <string name="tagline">Private MOV &amp; HEIC Studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_convert">Convert</string>
+    <string name="nav_queue">Queue</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Actions -->
+    <string name="action_import_files">Import Files</string>
+    <string name="action_photo_picker">Gallery Picker</string>
+    <string name="action_convert_now">Convert Now</string>
+    <string name="action_add_to_queue">Add to Batch</string>
+    <string name="action_start_batch">Start Batch</string>
+    <string name="action_cancel_batch">Cancel Active</string>
+    <string name="action_clear_completed">Clear Done</string>
+    <string name="action_save_gallery">Save to Gallery</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_create_preset">New Preset</string>
+
+    <!-- Privacy -->
+    <string name="privacy_badge">100% On-Device · Zero Uploads</string>
+    <string name="privacy_description">All MOV, HEIC, and HEIF decoding and conversions happen locally on your device hardware. No internet permission is requested.</string>
+
+    <!-- Empty States -->
+    <string name="empty_studio_title">Your Local Media Vault is Ready</string>
+    <string name="empty_studio_body">Open MOV, HEIC, HEIF, MP4, or JPEG files in full quality or queue a batch conversion to universal formats.</string>
+    <string name="empty_queue_title">No Batch Jobs Yet</string>
+    <string name="empty_queue_body">Select one or more videos or images to start hardware-accelerated conversions right here.</string>
+    <string name="empty_vault_title">No Converted Exports Yet</string>
+    <string name="empty_vault_body">Converted MP4, JPEG, PNG, and WebP files stay securely inside your local device vault.</string>
+
+    <!-- Viewer -->
+    <string name="viewer_hw_accel">HW Accel</string>
+    <string name="viewer_sw_decode">SW Decode</string>
+    <string name="viewer_metadata">Media Inspector</string>
+</resources>

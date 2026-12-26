@@ -1,0 +1,6 @@
+{
+  "name": "FrameShift",
+  "description": "Private local-only universal viewer and hardware-accelerated batch converter for MOV, HEIC/HEIF videos and images to MP4, JPEG, PNG, and WebP with custom social media presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
