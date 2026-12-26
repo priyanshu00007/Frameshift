@@ -20,3 +20,14 @@ View your app in AI Studio: https://ai.studio/apps/38965edd-83df-4975-a48c-616f6
 5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
 6. Run the app on an emulator or physical device
 7. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
+8. Or build from the command line: `.\gradlew.bat assembleDebug` — the APK is produced at `app/build/outputs/apk/debug/app-debug.apk`
+
+## Privacy Policy
+
+FrameShift is local-only: it holds no `INTERNET` permission, makes no network
+requests, and contains no ads, analytics, or trackers. All processing happens
+on-device.
+
+Privacy Policy page: https://priyanshu00007.github.io/Frameshift/privacy-policy.html
+(source: [`docs/privacy-policy.html`](docs/privacy-policy.html), published via
+GitHub Pages from the `/docs` folder on the `main` branch).
