@@ -20,7 +20,6 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.RotateRight
 import androidx.compose.material.icons.rounded.FitScreen
 import androidx.compose.material.icons.rounded.ZoomIn
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
@@ -106,7 +105,10 @@ fun ZoomableImageViewer(
     ) {
         val bmp = bitmap
         when {
-            isLoading -> CircularProgressIndicator(color = MaterialTheme.colorScheme.primary)
+            isLoading -> CinematicLoader(
+                label = "Loading…",
+                accent = MaterialTheme.colorScheme.primary,
+            )
             bmp != null && !bmp.isRecycled -> {
                 Image(
                     bitmap = bmp.asImageBitmap(),

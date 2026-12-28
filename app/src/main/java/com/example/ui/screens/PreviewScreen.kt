@@ -72,6 +72,7 @@ fun PreviewScreen(
 
     var controlsVisible by remember { mutableStateOf(true) }
     var isLocked by remember { mutableStateOf(false) }
+    var isPlayerSheetOpen by remember { mutableStateOf(false) }
     var showOverflowMenu by remember { mutableStateOf(false) }
     var showInspectorSheet by remember { mutableStateOf(false) }
 
@@ -138,6 +139,7 @@ fun PreviewScreen(
                     onPlaybackError("Switched to Software Safe Decode for smooth playback")
                 },
                 onPlaybackError = onPlaybackError,
+                onSettingsSheetVisibilityChange = { isPlayerSheetOpen = it },
             )
         } else {
             ZoomableImageViewer(
@@ -149,7 +151,7 @@ fun PreviewScreen(
 
         // Translucent auto-hiding Top Overlay Bar
         AnimatedVisibility(
-            visible = controlsVisible && !isLocked,
+            visible = controlsVisible && !isLocked && !isPlayerSheetOpen,
             enter = fadeIn(),
             exit = fadeOut(),
             modifier = Modifier.align(Alignment.TopCenter),

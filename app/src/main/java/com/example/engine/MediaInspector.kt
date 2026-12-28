@@ -163,7 +163,11 @@ object MediaInspector {
                         MediaFormat.MIMETYPE_VIDEO_HEVC -> "HEVC (H.265)"
                         MediaFormat.MIMETYPE_VIDEO_AVC -> "AVC (H.264)"
                         MediaFormat.MIMETYPE_VIDEO_VP9 -> "VP9"
+                        MediaFormat.MIMETYPE_VIDEO_VP8 -> "VP8"
                         MediaFormat.MIMETYPE_VIDEO_AV1 -> "AV1"
+                        MediaFormat.MIMETYPE_VIDEO_MPEG4 -> "MPEG-4"
+                        MediaFormat.MIMETYPE_VIDEO_MPEG2 -> "MPEG-2"
+                        MediaFormat.MIMETYPE_VIDEO_H263 -> "H.263"
                         else -> trackMime.removePrefix("video/").uppercase()
                     }
                     if (format.containsKey(MediaFormat.KEY_FRAME_RATE)) {

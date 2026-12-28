@@ -6,6 +6,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -33,7 +35,6 @@ import androidx.compose.material.icons.rounded.SwapHoriz
 import androidx.compose.material.icons.rounded.Videocam
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material3.Button
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilterChip
@@ -66,6 +67,7 @@ import com.example.data.local.MediaItemEntity
 import com.example.data.model.MediaKind
 import com.example.data.model.formatBytes
 import com.example.data.model.formatDuration
+import com.example.ui.components.CinematicLoader
 import com.example.ui.components.EmptyVaultState
 import com.example.ui.components.FormatBadge
 import com.example.ui.components.MediaThumbnailBox
@@ -74,6 +76,7 @@ import com.example.ui.components.SectionHeader
 import com.example.ui.components.StudioMetricCard
 import com.example.ui.state.FrameShiftUiState
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun StudioScreen(
     uiState: FrameShiftUiState,
@@ -111,7 +114,7 @@ fun StudioScreen(
                         color = MaterialTheme.colorScheme.onBackground,
                     )
                     Text(
-                        text = "Universal MOV & HEIC Studio",
+                        text = "Universal MOV, MKV & HEIC Studio",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
@@ -161,11 +164,12 @@ fun StudioScreen(
                         .padding(18.dp),
                     verticalArrangement = Arrangement.SpaceBetween,
                 ) {
-                    Row(
+                    FlowRow(
                         horizontalArrangement = Arrangement.spacedBy(6.dp),
-                        verticalAlignment = Alignment.CenterVertically,
+                        verticalArrangement = Arrangement.spacedBy(4.dp),
                     ) {
                         FormatBadge("MOV", Color(0xFFF59E0B))
+                        FormatBadge("MKV", Color(0xFFF59E0B))
                         FormatBadge("HEIC", Color(0xFFF59E0B))
                         Text(
                             text = "→",
@@ -215,7 +219,7 @@ fun StudioScreen(
                         modifier = Modifier.size(18.dp),
                     )
                     Spacer(modifier = Modifier.width(6.dp))
-                    Text("Open MOV/HEIC", maxLines = 1)
+                    Text("Open Files", maxLines = 1)
                 }
                 OutlinedButton(
                     onClick = onPickGallery,
@@ -249,10 +253,9 @@ fun StudioScreen(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
-                        CircularProgressIndicator(
-                            modifier = Modifier.size(20.dp),
-                            strokeWidth = 2.5.dp,
-                            color = MaterialTheme.colorScheme.primary,
+                        CinematicLoader(
+                            size = 30.dp,
+                            accent = MaterialTheme.colorScheme.primary,
                         )
                         Text(
                             text = "Copying into private local vault & inspecting codecs…",
@@ -377,8 +380,8 @@ fun StudioScreen(
             item {
                 EmptyVaultState(
                     title = "Your Local Media Vault is Ready",
-                    body = "Import MOV, HEIC, HEIF, MP4, or JPEG files using zero-permission pickers. Everything stays strictly on your device.",
-                    ctaLabel = "Import MOV / HEIC",
+                    body = "Import MOV, MKV, WebM, MP4, HEIC, HEIF, or JPEG files using zero-permission pickers. Everything stays strictly on your device.",
+                    ctaLabel = "Import Files",
                     onCtaClick = onPickDocuments,
                 )
             }

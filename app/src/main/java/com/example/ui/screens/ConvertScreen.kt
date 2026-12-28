@@ -182,7 +182,7 @@ fun ConvertScreen(
             item {
                 EmptyVaultState(
                     title = "Pick Media to Convert",
-                    body = "Options automatically adapt to your selection — video controls for MOV/MP4, photo controls for HEIC/HEIF.",
+                    body = "Options automatically adapt to your selection — video controls for MOV, MKV, WebM and MP4; photo controls for HEIC/HEIF.",
                     ctaLabel = "Open Gallery",
                     onCtaClick = onPickGallery,
                     showIllustration = false,
